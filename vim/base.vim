@@ -1,5 +1,4 @@
 " == Basic VIM settings ==
-let g:netrw_liststyle=3   " netrw tree list
 
 set clipboard=unnamed     " Copy and Paste to system clipboard (use unnamedplus on linux)
 
@@ -88,3 +87,5 @@ augroup END
 "set shiftround      " use multiple of Shiftwidth when indenting with '<' and '>'
 "set scrolloff=4           " start scrolling n rows above/below the top/bottom
 "set sidescrolloff=8       " start scrolling n cols to the side of the screen
+
+"let g:netrw_liststyle=3   " netrw tree list

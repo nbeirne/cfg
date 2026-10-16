@@ -7,8 +7,8 @@ runtime base.vim
 " == plugins == 
 
 " nvim-tree replaces netrw; must be set before netrw's plugin/ script loads.
-let g:loaded_netrw = 1
-let g:loaded_netrwPlugin = 1
+"let g:loaded_netrw = 1
+"let g:loaded_netrwPlugin = 1
 
 " :lua vim.pack.update()           review in new tab, :w to apply, :q to cancel
 " :lua vim.pack.del({ "name" })    after removing a plugin from this list
@@ -27,14 +27,14 @@ vim.pack.add({
   { src = "https://github.com/nvim-telescope/telescope.nvim" }, -- window for searching buffers/files
   { src = "https://github.com/nvim-lua/plenary.nvim" },         -- required for telescope
 
-  { src = "https://github.com/nvim-tree/nvim-tree.lua", version = vim.version.range("*") },
-  { src = "https://github.com/nvim-tree/nvim-web-devicons" },
+  -- { src = "https://github.com/nvim-tree/nvim-tree.lua", version = vim.version.range("*") },
+  -- { src = "https://github.com/nvim-tree/nvim-web-devicons" },
 
   -- language plugins
   { src = "https://github.com/neovim/nvim-lspconfig" },
 })
 
-require("nvim-tree").setup({})
+--require("nvim-tree").setup({})
 require("lsp")
 EOF
 
