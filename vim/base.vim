@@ -15,8 +15,6 @@ set linebreak             " break on words when wrap is on
 "set list                  " end of line/tab chars 
 set number                " line numbers
 "set relativenumber        " relative number to the current column
-set scrolloff=4           " start scrolling n rows above/below the top/bottom
-set sidescrolloff=8       " start scrolling n cols to the side of the screen
 
 
 " == indentation ==
@@ -88,3 +86,5 @@ augroup END
 
 "set smartindent     " smart indentation after a new line (ie, {, },
 "set shiftround      " use multiple of Shiftwidth when indenting with '<' and '>'
+"set scrolloff=4           " start scrolling n rows above/below the top/bottom
+"set sidescrolloff=8       " start scrolling n cols to the side of the screen

@@ -6,27 +6,26 @@ let &runtimepath = s:dir . ',' . &runtimepath
 " nvim defaults that Vim lacks. Before base.vim, since `syntax on` would reset its colorscheme.
 filetype plugin indent on
 syntax on
-set history=10000
-set hidden
-set autoread
-set nrformats-=octal
-set autoindent
-set smarttab
-set incsearch
-set hlsearch
-set sidescroll=1
-set laststatus=2
-set ruler
-" nvim has belloff=all, so it never beeps.
-set visualbell
+set history=10000       " store history of : commands
+set hidden              " dont unload buffers when abandoned (allows switch from unsaved buffers)
+set autoread            " reload files which have changed.
+set nrformats-=octal    " remove octal from CTRL-A and CTRL-X (increase/decrease)
+set autoindent          " copy indent from current line when starting new line
+set smarttab            " set <Tab> to indent by shiftwidth
+set incsearch           " show / results when typing
+set hlsearch            " highlight all search matches
+set sidescroll=1        " min. cols to scroll horizontally (when wrap is off)
+set laststatus=2        " when statusline is shown. 2=always
+set ruler               " show line/col/% pos in the statusline
+set visualbell          " remove beeps. nvim has belloff=all
 
 runtime base.vim
 
 set viminfo+=n~/.local/share/viminfo
-set mouse=a
-set ttymouse=sgr
-set modelines=1
+set mouse=a             " mouse
+set ttymouse=sgr        " mouse type
 
+" fix colors
 if has('termguicolors')
   " Vim only knows the truecolor escapes for xterm-like $TERM, not tmux/screen.
   if &term =~# '^\(tmux\|screen\)'
