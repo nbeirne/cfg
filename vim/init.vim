@@ -2,8 +2,6 @@
 "" nvim entry point
 "
 
-set modelines=1
-
 runtime base.vim
 
 " == plugins == 
