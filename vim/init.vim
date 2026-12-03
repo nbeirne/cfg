@@ -21,8 +21,8 @@ vim.pack.add({
   -- { src = "https://github.com/mhinz/vim-grepper" }, -- config below
 
   --- IDE like features.
-  { src = "https://github.com/tpope/vim-fugitive" }, -- git
-  { src = "https://github.com/tpope/vim-surround" }, -- delete and change within pairs. noun: s<Q> (cs'")
+  { src = "https://github.com/tpope/vim-fugitive" }, -- git helpers
+  -- { src = "https://github.com/tpope/vim-surround" }, -- delete and change within pairs. noun: s<Q> (cs'")
 
   { src = "https://github.com/nvim-telescope/telescope.nvim" }, -- window for searching buffers/files
   { src = "https://github.com/nvim-lua/plenary.nvim" },         -- required for telescope
@@ -40,6 +40,7 @@ EOF
 
 colorscheme challenger_deep
 
+let mapleader = " "       " set <Leader>
 nnoremap <Leader>bd <cmd>Kwbd<CR>
 nnoremap <Leader>ff <cmd>Telescope find_files<CR>
 nnoremap <Leader>fG <cmd>Telescope git_files<CR>

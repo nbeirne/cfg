@@ -76,7 +76,9 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This lo
 
 eval "$(rbenv init - $(basename $SHELL))"
+eval "$(go env)"
 
 export PATH=~/.local/bin/:$PATH
 export PATH=~/.git/commands/:$PATH
 export PATH=~/.ghcup/bin:$PATH
+export PATH="$(go env GOPATH)/bin:$PATH"

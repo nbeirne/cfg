@@ -1,7 +1,15 @@
-" == Basic VIM settings ==
 
-set clipboard=unnamed     " Copy and Paste to system clipboard (use unnamedplus on linux)
+" == behavioural settings ==
 
+
+set tabstop=4             " indentation: a tab is four spaces
+set shiftwidth=4          " indentation: number of spaces to use for autoindenting
+set expandtab             " indentation: insert spaces when tab is pressed
+
+set wildignorecase        " ignore case in tab complete in the command line (:e rea<tab> -> :e README)
+set path=.,,,**           " path for :find, gf, and other file search ops
+set ignorecase            " ignore case in / search
+set smartcase             " if you / search with a capital, don't ignore case
 
 " == visual settings ==
 
@@ -15,23 +23,8 @@ set linebreak             " break on words when wrap is on
 set number                " line numbers
 "set relativenumber        " relative number to the current column
 
-
-" == indentation ==
-set tabstop=4             " a tab is four spaces
-set shiftwidth=4          " number of spaces to use for autoindenting
-set expandtab             " insert spaces when tab is pressed
-
-
-" == Keybindings ==
-let mapleader = " "       " set <Leader>
-
-
-" == completion and search behaviour ==
-set wildignorecase        " ignore case in tab complete in the command line (:e rea<tab> -> :e README)
-set path=.,,,**           " path for :find, gf, and other file search ops
-set ignorecase            " ignore case in / search
-set smartcase             " if you / search with a capital, don't ignore case
-
+"set clipboard=unnamed     " Copy and Paste to system clipboard (use unnamedplus on linux)
+vnoremap <C-c> "+y        " ctrl-c in visual mode should copy to system clipboard
 
 " == search tools ==
 if executable('rg')
